@@ -1,0 +1,454 @@
+{
+  "ok": true,
+  "reports": [
+    {
+      "variant": "halfcost",
+      "replicas": 10,
+      "turns": 40,
+      "a_mean_tokens": 7288147.1,
+      "b_mean_tokens": 121013.0,
+      "a_std_tokens": 463903.42984084523,
+      "b_std_tokens": 7933.108932400546,
+      "mean_token_reduction": 0.98339767672934,
+      "mean_usd_reduction": 0.9898799884095734,
+      "reduction_ci95_low": 0.9833756965490393,
+      "reduction_ci95_high": 0.9834196569096406,
+      "welch_t": 48.84886241679445,
+      "welch_df": 9.005263857655187,
+      "p_value_approx": 0.0,
+      "pass_50pct": true,
+      "pass_90pct": true,
+      "significant_p05": true,
+      "replicas_detail": [
+        {
+          "replica": 0,
+          "seed": 42,
+          "a_tokens": 6868235,
+          "b_tokens": 113834,
+          "a_usd": 22.8499935,
+          "b_usd": 0.23350800000000002,
+          "token_reduction": 0.9834260184749066,
+          "usd_reduction": 0.9897808286028615,
+          "variant": "halfcost"
+        },
+        {
+          "replica": 1,
+          "seed": 1039,
+          "a_tokens": 7211870,
+          "b_tokens": 119705,
+          "a_usd": 24.2244285,
+          "b_usd": 0.2454135,
+          "token_reduction": 0.9834016697472362,
+          "usd_reduction": 0.9898691727650045,
+          "variant": "halfcost"
+        },
+        {
+          "replica": 2,
+          "seed": 2036,
+          "a_tokens": 6868235,
+          "b_tokens": 113834,
+          "a_usd": 22.8499935,
+          "b_usd": 0.23350800000000002,
+          "token_reduction": 0.9834260184749066,
+          "usd_reduction": 0.9897808286028615,
+          "variant": "halfcost"
+        },
+        {
+          "replica": 3,
+          "seed": 3033,
+          "a_tokens": 7924307,
+          "b_tokens": 131893,
+          "a_usd": 27.073966499999997,
+          "b_usd": 0.2701165,
+          "token_reduction": 0.9833558947173551,
+          "usd_reduction": 0.9900230171297583,
+          "variant": "halfcost"
+        },
+        {
+          "replica": 4,
+          "seed": 4030,
+          "a_tokens": 7924307,
+          "b_tokens": 131893,
+          "a_usd": 27.073966499999997,
+          "b_usd": 0.2701165,
+          "token_reduction": 0.9833558947173551,
+          "usd_reduction": 0.9900230171297583,
+          "variant": "halfcost"
+        },
+        {
+          "replica": 5,
+          "seed": 5027,
+          "a_tokens": 7211870,
+          "b_tokens": 119705,
+          "a_usd": 24.2244285,
+          "b_usd": 0.2454135,
+          "token_reduction": 0.9834016697472362,
+          "usd_reduction": 0.9898691727650045,
+          "variant": "halfcost"
+        },
+        {
+          "replica": 6,
+          "seed": 6024,
+          "a_tokens": 7211870,
+          "b_tokens": 119705,
+          "a_usd": 24.2244285,
+          "b_usd": 0.2454135,
+          "token_reduction": 0.9834016697472362,
+          "usd_reduction": 0.9898691727650045,
+          "variant": "halfcost"
+        },
+        {
+          "replica": 7,
+          "seed": 7021,
+          "a_tokens": 7924307,
+          "b_tokens": 131893,
+          "a_usd": 27.073966499999997,
+          "b_usd": 0.2701165,
+          "token_reduction": 0.9833558947173551,
+          "usd_reduction": 0.9900230171297583,
+          "variant": "halfcost"
+        },
+        {
+          "replica": 8,
+          "seed": 8018,
+          "a_tokens": 6868235,
+          "b_tokens": 113834,
+          "a_usd": 22.8499935,
+          "b_usd": 0.23350800000000002,
+          "token_reduction": 0.9834260184749066,
+          "usd_reduction": 0.9897808286028615,
+          "variant": "halfcost"
+        },
+        {
+          "replica": 9,
+          "seed": 9015,
+          "a_tokens": 6868235,
+          "b_tokens": 113834,
+          "a_usd": 22.8499935,
+          "b_usd": 0.23350800000000002,
+          "token_reduction": 0.9834260184749066,
+          "usd_reduction": 0.9897808286028615,
+          "variant": "halfcost"
+        }
+      ],
+      "live_projection": {
+        "session_id": "01a2413e-0b1e-70d3-950e-2ea53b0c5c1a",
+        "total_tokens": 32556678,
+        "reread_share": 0.9436638467843679,
+        "projected_cut": 0.8492974928215956,
+        "baseline_usd": 40.220128,
+        "projected_usd": 12.569823
+      },
+      "ts": 1796403015.7917774
+    },
+    {
+      "variant": "shock",
+      "replicas": 10,
+      "turns": 40,
+      "a_mean_tokens": 7376968.6,
+      "b_mean_tokens": 8819.8,
+      "a_std_tokens": 1212233.6136214926,
+      "b_std_tokens": 689.9688881874796,
+      "mean_token_reduction": 0.9987881880754097,
+      "mean_usd_reduction": 0.999037978323566,
+      "reduction_ci95_low": 0.9987092894355624,
+      "reduction_ci95_high": 0.998867086715257,
+      "welch_t": 19.22082370189148,
+      "welch_df": 9.000005831212617,
+      "p_value_approx": 0.003372847244253463,
+      "pass_50pct": true,
+      "pass_90pct": true,
+      "significant_p05": true,
+      "replicas_detail": [
+        {
+          "replica": 0,
+          "seed": 42,
+          "a_tokens": 5877169,
+          "b_tokens": 7953,
+          "a_usd": 18.865446,
+          "b_usd": 0.020999500000000008,
+          "token_reduction": 0.9986467974632004,
+          "usd_reduction": 0.9988868802783671,
+          "variant": "shock"
+        },
+        {
+          "replica": 1,
+          "seed": 1039,
+          "a_tokens": 9027523,
+          "b_tokens": 9726,
+          "a_usd": 31.465124999999997,
+          "b_usd": 0.02594500000000002,
+          "token_reduction": 0.9989226280564447,
+          "usd_reduction": 0.9991754362965346,
+          "variant": "shock"
+        },
+        {
+          "replica": 2,
+          "seed": 2036,
+          "a_tokens": 8637640,
+          "b_tokens": 9529,
+          "a_usd": 29.916867000000003,
+          "b_usd": 0.02539550000000002,
+          "token_reduction": 0.99889680514585,
+          "usd_reduction": 0.9991511310325376,
+          "variant": "shock"
+        },
+        {
+          "replica": 3,
+          "seed": 3033,
+          "a_tokens": 8645578,
+          "b_tokens": 9529,
+          "a_usd": 29.935149000000003,
+          "b_usd": 0.02539550000000002,
+          "token_reduction": 0.998897818052188,
+          "usd_reduction": 0.999151649453958,
+          "variant": "shock"
+        },
+        {
+          "replica": 4,
+          "seed": 4030,
+          "a_tokens": 7904541,
+          "b_tokens": 9135,
+          "a_usd": 26.970170500000002,
+          "b_usd": 0.024296500000000016,
+          "token_reduction": 0.9988443351739209,
+          "usd_reduction": 0.9990991343566034,
+          "variant": "shock"
+        },
+        {
+          "replica": 5,
+          "seed": 5027,
+          "a_tokens": 7188998,
+          "b_tokens": 8741,
+          "a_usd": 24.120969999999996,
+          "b_usd": 0.023197500000000013,
+          "token_reduction": 0.9987841142812949,
+          "usd_reduction": 0.9990382849445939,
+          "variant": "shock"
+        },
+        {
+          "replica": 6,
+          "seed": 6024,
+          "a_tokens": 6189586,
+          "b_tokens": 8150,
+          "a_usd": 20.122822499999998,
+          "b_usd": 0.02154900000000001,
+          "token_reduction": 0.9986832721930029,
+          "usd_reduction": 0.9989291263688282,
+          "variant": "shock"
+        },
+        {
+          "replica": 7,
+          "seed": 7021,
+          "a_tokens": 7192122,
+          "b_tokens": 8741,
+          "a_usd": 24.1279515,
+          "b_usd": 0.023197500000000013,
+          "token_reduction": 0.9987846424184684,
+          "usd_reduction": 0.9990385632199236,
+          "variant": "shock"
+        },
+        {
+          "replica": 8,
+          "seed": 8018,
+          "a_tokens": 7537773,
+          "b_tokens": 8938,
+          "a_usd": 25.517978000000003,
+          "b_usd": 0.023747000000000015,
+          "token_reduction": 0.9988142386352044,
+          "usd_reduction": 0.9990694011884484,
+          "variant": "shock"
+        },
+        {
+          "replica": 9,
+          "seed": 9015,
+          "a_tokens": 5568756,
+          "b_tokens": 7756,
+          "a_usd": 17.631987,
+          "b_usd": 0.020450000000000006,
+          "token_reduction": 0.9986072293345228,
+          "usd_reduction": 0.9988401760958648,
+          "variant": "shock"
+        }
+      ],
+      "live_projection": {
+        "session_id": "01a2413e-0b1e-70d3-950e-2ea53b0c5c1a",
+        "total_tokens": 32556678,
+        "reread_share": 0.9436638467843679,
+        "projected_cut": 0.8492974928215956,
+        "baseline_usd": 40.220128,
+        "projected_usd": 12.569823
+      },
+      "ts": 1796403021.7448883
+    },
+    {
+      "variant": "runtime",
+      "replicas": 10,
+      "turns": 40,
+      "a_mean_tokens": 6831386.2,
+      "b_mean_tokens": 9353.8,
+      "a_std_tokens": 983754.7211286178,
+      "b_std_tokens": 651.9106619093686,
+      "mean_token_reduction": 0.998618258759987,
+      "mean_usd_reduction": 0.9992446095784647,
+      "reduction_ci95_low": 0.9985490831607788,
+      "reduction_ci95_high": 0.9986874343591952,
+      "welch_t": 21.929405221967286,
+      "welch_df": 9.000007904511103,
+      "p_value_approx": 0.0,
+      "pass_50pct": true,
+      "pass_90pct": true,
+      "significant_p05": true,
+      "replicas_detail": [
+        {
+          "replica": 0,
+          "seed": 42,
+          "a_tokens": 6206132,
+          "b_tokens": 8911,
+          "a_usd": 20.2017915,
+          "b_usd": 0.01609149999999999,
+          "token_reduction": 0.998564162025558,
+          "usd_reduction": 0.9992034617325894,
+          "variant": "runtime"
+        },
+        {
+          "replica": 1,
+          "seed": 1039,
+          "a_tokens": 6532989,
+          "b_tokens": 9176,
+          "a_usd": 21.5091145,
+          "b_usd": 0.016572999999999994,
+          "token_reduction": 0.9985954361778353,
+          "usd_reduction": 0.9992294894334214,
+          "variant": "runtime"
+        },
+        {
+          "replica": 2,
+          "seed": 2036,
+          "a_tokens": 5887664,
+          "b_tokens": 8722,
+          "a_usd": 18.9280245,
+          "b_usd": 0.015761999999999995,
+          "token_reduction": 0.9985185975286633,
+          "usd_reduction": 0.9991672665047533,
+          "variant": "runtime"
+        },
+        {
+          "replica": 3,
+          "seed": 3033,
+          "a_tokens": 7924307,
+          "b_tokens": 10084,
+          "a_usd": 27.073966499999997,
+          "b_usd": 0.018194999999999992,
+          "token_reduction": 0.9987274597008925,
+          "usd_reduction": 0.9993279521860973,
+          "variant": "runtime"
+        },
+        {
+          "replica": 4,
+          "seed": 4030,
+          "a_tokens": 8293109,
+          "b_tokens": 10311,
+          "a_usd": 28.549069499999998,
+          "b_usd": 0.018600499999999992,
+          "token_reduction": 0.9987566785870052,
+          "usd_reduction": 0.9993484726358595,
+          "variant": "runtime"
+        },
+        {
+          "replica": 5,
+          "seed": 5027,
+          "a_tokens": 6532989,
+          "b_tokens": 9176,
+          "a_usd": 21.5091145,
+          "b_usd": 0.016572999999999994,
+          "token_reduction": 0.9985954361778353,
+          "usd_reduction": 0.9992294894334214,
+          "variant": "runtime"
+        },
+        {
+          "replica": 6,
+          "seed": 6024,
+          "a_tokens": 6868235,
+          "b_tokens": 9403,
+          "a_usd": 22.8499935,
+          "b_usd": 0.016978499999999994,
+          "token_reduction": 0.9986309437577485,
+          "usd_reduction": 0.9992569582131391,
+          "variant": "runtime"
+        },
+        {
+          "replica": 7,
+          "seed": 7021,
+          "a_tokens": 8293109,
+          "b_tokens": 10311,
+          "a_usd": 28.549069499999998,
+          "b_usd": 0.018600499999999992,
+          "token_reduction": 0.9987566785870052,
+          "usd_reduction": 0.9993484726358595,
+          "variant": "runtime"
+        },
+        {
+          "replica": 8,
+          "seed": 8018,
+          "a_tokens": 5887664,
+          "b_tokens": 8722,
+          "a_usd": 18.9280245,
+          "b_usd": 0.015761999999999995,
+          "token_reduction": 0.9985185975286633,
+          "usd_reduction": 0.9991672665047533,
+          "variant": "runtime"
+        },
+        {
+          "replica": 9,
+          "seed": 9015,
+          "a_tokens": 5887664,
+          "b_tokens": 8722,
+          "a_usd": 18.9280245,
+          "b_usd": 0.015761999999999995,
+          "token_reduction": 0.9985185975286633,
+          "usd_reduction": 0.9991672665047533,
+          "variant": "runtime"
+        }
+      ],
+      "live_projection": {
+        "session_id": "01a2413e-0b1e-70d3-950e-2ea53b0c5c1a",
+        "total_tokens": 32556678,
+        "reread_share": 0.9436638467843679,
+        "projected_cut": 0.8492974928215956,
+        "baseline_usd": 40.220128,
+        "projected_usd": 12.569823
+      },
+      "ts": 1796403029.4763317
+    }
+  ],
+  "summary": {
+    "halfcost": {
+      "mean_token_reduction": 0.98339767672934,
+      "ci95": [
+        0.9833756965490393,
+        0.9834196569096406
+      ],
+      "p": 0.0,
+      "significant": true
+    },
+    "shock": {
+      "mean_token_reduction": 0.9987881880754097,
+      "ci95": [
+        0.9987092894355624,
+        0.998867086715257
+      ],
+      "p": 0.003372847244253463,
+      "significant": true
+    },
+    "runtime": {
+      "mean_token_reduction": 0.998618258759987,
+      "ci95": [
+        0.9985490831607788,
+        0.9986874343591952
+      ],
+      "p": 0.0,
+      "significant": true
+    }
+  }
+}

@@ -1,0 +1,1 @@
+"""Local HalfCost foreverbox benchmarks."""

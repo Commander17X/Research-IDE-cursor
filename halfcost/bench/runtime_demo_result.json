@@ -1,0 +1,12 @@
+{
+  "version": "0.3.0",
+  "turns": 20,
+  "naive_tokens": 177740,
+  "runtime_tokens": 4820,
+  "token_reduction": 0.9728817373691909,
+  "tool_puts": 5,
+  "tool_hits": 15,
+  "handoffs": 0,
+  "pass_90pct": true,
+  "metrics_file": "C:\\Users\\jaimy\\halfcost-harness\\logs\\metrics.prom"
+}

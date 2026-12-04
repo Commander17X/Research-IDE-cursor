@@ -1,0 +1,13 @@
+{
+  "ts": 1796403012.9062958,
+  "reread_share": 0.9728817373691909,
+  "wake_kill_total": 0,
+  "handoff_total": 0,
+  "tool_cache_hit_rate": 0.75,
+  "tokens_per_useful_wake": 241.0,
+  "useful_wakes": 20,
+  "total_tokens": 4820,
+  "tool_cache_hits": 15,
+  "tool_cache_misses": 5,
+  "source": "bench"
+}

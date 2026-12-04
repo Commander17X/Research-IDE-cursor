@@ -1,0 +1,22 @@
+{
+  "token_reduction": 0.998359705242501,
+  "usd_reduction": 0.9989599515030408,
+  "empty_wakes_killed": 48,
+  "useful_wakes": 40,
+  "handoffs": 0,
+  "tool_cache_hits": 35,
+  "delta_avg_ratio": 0.8922301354962098,
+  "naive_tokens": 6860962,
+  "shock_tokens": 11254,
+  "naive_usd": 22.775860999999995,
+  "shock_usd": 0.023688000000000004,
+  "fleet_projection": {
+    "wakeups_per_day": 88,
+    "empty_wake_fraction": 0.7,
+    "empty_wakes_killed": 61,
+    "tokens_before": 7040000,
+    "tokens_after_gate": 2160000,
+    "w_reduction": 0.6931818181818181
+  },
+  "pass_90pct": true
+}

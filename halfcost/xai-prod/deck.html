@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>HalfCost — xAI Foreverbox Dominance</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+:root { --bg:#050505; --fg:#f2f2f2; --muted:#9a9ab0; --accent:#00E5A8; --warn:#FF4D6D; --card:#12121a; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { background:var(--bg); color:var(--fg); font-family:Inter,system-ui,sans-serif; overflow:hidden; }
+.slide-deck { width:100vw; height:100vh; max-width:calc(100vh * 16/9); max-height:calc(100vw * 9/16); margin:auto; position:absolute; inset:0; }
+.slide { position:absolute; inset:0; display:none; padding:56px 64px; background:radial-gradient(1200px 600px at 10% -10%, #0b2a22 0%, var(--bg) 55%); }
+.slide.active { display:flex; flex-direction:column; justify-content:center; gap:18px; }
+h1 { font-size:clamp(36px,5.5vw,72px); line-height:1.05; letter-spacing:-.02em; }
+h2 { font-size:clamp(24px,3vw,40px); color:var(--accent); }
+p,li { font-size:clamp(16px,1.6vw,22px); color:var(--muted); line-height:1.45; }
+.big { font-size:clamp(48px,8vw,96px); color:var(--accent); font-weight:700; }
+.grid { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+.card { background:var(--card); border:1px solid #222; border-radius:16px; padding:20px 22px; }
+.card b { color:var(--fg); display:block; font-size:28px; margin-bottom:6px; }
+.progress-bar { position:fixed; top:0; left:0; height:3px; background:var(--accent); z-index:10; }
+.nav { position:fixed; bottom:24px; left:50%; transform:translateX(-50%); display:flex; gap:16px; align-items:center; z-index:10; }
+.nav button { width:40px; height:40px; border-radius:50%; border:0; background:#222; color:#fff; cursor:pointer; }
+.tag { color:var(--warn); font-weight:600; letter-spacing:.08em; text-transform:uppercase; font-size:13px; }
+.chart-box { width:min(90%,720px); height:280px; }
+ul { padding-left:1.2em; }
+</style>
+</head>
+<body>
+<div class="progress-bar" id="bar"></div>
+<div class="slide-deck">
+
+<div class="slide active">
+  <div class="tag">xAI internal · HalfCost 0.3.0</div>
+  <h1>Stop optimizing cache hit %.<br/>Start destroying <span style="color:var(--accent)">W × C</span>.</h1>
+  <p>Production-tested foreverbox control plane. Measured on real Grok Build + this PC.</p>
+</div>
+
+<div class="slide">
+  <h2>The blind spot</h2>
+  <p>This Grok Build session:</p>
+  <div class="grid">
+    <div class="card"><b>25.2M</b> total tokens</div>
+    <div class="card"><b>94.8%</b> cached re-reads</div>
+    <div class="card"><b>1.12M</b> fresh input</div>
+    <div class="card"><b>~$31</b> rate-model burn</div>
+  </div>
+  <p>Prompt cache at 0.25× made re-reads cheaper. It did not make them smaller.</p>
+</div>
+
+<div class="slide">
+  <h2>The law</h2>
+  <p class="big">COST ≈ W × C</p>
+  <p>Wake-ups × context carried each wake. Halve either. Crush both. Avoid the 200K 2× cliff.</p>
+</div>
+
+<div class="slide">
+  <h2>Shock stack (measured)</h2>
+  <div class="chart-box"><canvas id="cutChart"></canvas></div>
+  <p>Naive paste vs Shock (WakeGate × Disk × Cache × Delta × Cliff): <b style="color:var(--accent)">99.8% token cut</b> · 6.86M → 11.3k</p>
+</div>
+
+<div class="slide">
+  <h2>A/B — 10 replicas · PASS</h2>
+  <div class="grid">
+    <div class="card"><b>98.34%</b> halfcost · p≈0</div>
+    <div class="card"><b>99.88%</b> shock · p≈0.003</div>
+    <div class="card"><b>99.86%</b> runtime · p≈0</div>
+    <div class="card"><b>84.9%</b> live session projection</div>
+  </div>
+  <p>A = naive paste · B = HalfCost. Welch significant on all arms. JSON: bench/ab_report.json</p>
+</div>
+
+<div class="slide">
+  <h2>Production gate — PASS</h2>
+  <div class="grid">
+    <div class="card"><b>36/36</b> unit tests</div>
+    <div class="card"><b>98.3%</b> bench cut</div>
+    <div class="card"><b>99.8%</b> shock cut</div>
+    <div class="card"><b>97.3%</b> ProductionRuntime</div>
+  </div>
+  <p>KPIs shipped: reread_share · tokens_per_useful_wake · wake_kill · handoff · tool_cache_hit_rate · A/B</p>
+</div>
+
+<div class="slide">
+  <h2>Why xAI wins</h2>
+  <ul>
+    <li>Foreverbox shared FS is an unfair advantage — if chat stops pasting the disk.</li>
+    <li>Competitors will copy 0.25× cache pricing. They will not invent this control plane overnight.</li>
+    <li>Ship reread_share as a fleet KPI. A/B on Grok Bot Ultra.</li>
+    <li>Heavy = Grok-4.7. Local tiny models only for Wake Gate.</li>
+  </ul>
+</div>
+
+<div class="slide">
+  <h2>Ask</h2>
+  <ol style="color:var(--muted); font-size:clamp(16px,1.6vw,22px); line-height:1.6; padding-left:1.2em;">
+    <li>Adopt foreverbox STATUS / shared_cache / HANDOFF contract.</li>
+    <li>Emit reread_share + tokens_per_useful_wake in product analytics.</li>
+    <li>Fleet A/B. Publish the curve.</li>
+  </ol>
+  <p style="margin-top:18px;">Pack: <code style="color:var(--accent)">halfcost-harness/xai-prod/</code></p>
+</div>
+
+</div>
+<div class="nav">
+  <button onclick="go(-1)">←</button>
+  <span id="n" style="color:#888">1</span>
+  <button onclick="go(1)">→</button>
+</div>
+<script>
+const slides=[...document.querySelectorAll('.slide')]; let i=0;
+function show(k){ i=(k+slides.length)%slides.length; slides.forEach((s,j)=>s.classList.toggle('active',j===i));
+ document.getElementById('n').textContent=(i+1)+'/'+slides.length; document.getElementById('bar').style.width=((i+1)/slides.length*100)+'%';}
+function go(d){ show(i+d); }
+document.addEventListener('keydown',e=>{ if(e.key==='ArrowRight'||e.key===' ') go(1); if(e.key==='ArrowLeft') go(-1); });
+show(0);
+new Chart(document.getElementById('cutChart'),{type:'bar',data:{labels:['Naive','Shock stack'],datasets:[{label:'Tokens',data:[6860962,11254],backgroundColor:['#FF4D6D','#00E5A8']}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{y:{type:'logarithmic',ticks:{color:'#9a9ab0'},grid:{color:'#222'}},x:{ticks:{color:'#9a9ab0'},grid:{display:false}}}}});
+</script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+﻿{
+    "ts":  "2026-12-04T16:50:05.2243658+00:00",
+    "ok":  true,
+    "unittest_ok":  true,
+    "bench_token_reduction":  0.98316474403800758,
+    "bench_ok":  true,
+    "shock_token_reduction":  0.998359705242501,
+    "shock_ok":  true,
+    "shock_naive_tokens":  6860962,
+    "shock_tokens":  11254,
+    "runtime_token_reduction":  0.97288173736919081,
+    "runtime_ok":  true,
+    "monitor_ok":  true,
+    "monitor_skipped":  false,
+    "monitor_reason":  "loaded session",
+    "metrics_prom_ok":  true,
+    "metrics_prom_path":  "C:\\Users\\jaimy\\halfcost-harness\\logs\\metrics.prom",
+    "failures":  [
+
+                 ],
+    "ab_ok":  true,
+    "ab_summary":  {
+                       "halfcost":  {
+                                        "mean_token_reduction":  0.98339767672934,
+                                        "ci95":  [
+                                                     0.9833756965490393,
+                                                     0.9834196569096406
+                                                 ],
+                                        "p":  0.0,
+                                        "significant":  true
+                                    },
+                       "shock":  {
+                                     "mean_token_reduction":  0.9987881880754097,
+                                     "ci95":  [
+                                                  0.9987092894355624,
+                                                  0.998867086715257
+                                              ],
+                                     "p":  0.003372847244253463,
+                                     "significant":  true
+                                 },
+                       "runtime":  {
+                                       "mean_token_reduction":  0.998618258759987,
+                                       "ci95":  [
+                                                    0.9985490831607788,
+                                                    0.9986874343591952
+                                                ],
+                                       "p":  0.0,
+                                       "significant":  true
+                                   }
+                   }
+}

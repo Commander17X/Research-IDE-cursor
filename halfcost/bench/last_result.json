@@ -1,0 +1,34 @@
+{
+  "turns": 40,
+  "token_reduction": 0.9831647440380077,
+  "usd_reduction": 0.9898098105220211,
+  "pass_50pct": true,
+  "naive": {
+    "turns": 40,
+    "fresh_input": 6865565,
+    "cached_input": 5200,
+    "output": 470,
+    "total_tokens": 6871235,
+    "usd": 22.853157,
+    "handoffs": 0,
+    "tool_cache_hits": 0,
+    "peak_session": 335155,
+    "path": "C:\\Users\\jaimy\\halfcost-harness\\logs\\naive_turns.jsonl"
+  },
+  "halfcost": {
+    "turns": 40,
+    "fresh_input": 107269,
+    "cached_input": 5840,
+    "output": 2570,
+    "total_tokens": 115679,
+    "usd": 0.232878,
+    "handoffs": 0,
+    "tool_cache_hits": 35,
+    "peak_session": 5545,
+    "path": "C:\\Users\\jaimy\\halfcost-harness\\logs\\halfcost_turns.jsonl",
+    "tool_cache_misses": 5
+  },
+  "naive_ms": 22.23760000197217,
+  "halfcost_ms": 369.3226999603212,
+  "speedup": 0.060211841850937683
+}

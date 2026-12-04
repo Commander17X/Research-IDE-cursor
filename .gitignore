@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# HalfCost runtime junk (do not commit)
+halfcost/box_state/
+halfcost/cache/
+halfcost/logs/*_turns.jsonl
+halfcost/xai-prod/out/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

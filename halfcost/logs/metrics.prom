@@ -1,0 +1,16 @@
+# HELP halfcost_reread_share Fraction of tokens that are cached re-reads / cut by stack.
+# TYPE halfcost_reread_share gauge
+halfcost_reread_share 0.9728817373691909
+# HELP halfcost_wake_kill_total Heartbeats suppressed by Wake Gate.
+# TYPE halfcost_wake_kill_total counter
+halfcost_wake_kill_total 0
+# HELP halfcost_handoff_total Context handoffs performed.
+# TYPE halfcost_handoff_total counter
+halfcost_handoff_total 0
+# HELP halfcost_tool_cache_hit_rate Shared tool-cache hit rate.
+# TYPE halfcost_tool_cache_hit_rate gauge
+halfcost_tool_cache_hit_rate 0.75
+# HELP halfcost_tokens_per_useful_wake Tokens billed per useful Heavy wake.
+# TYPE halfcost_tokens_per_useful_wake gauge
+halfcost_tokens_per_useful_wake 241.0
+# timestamp 1796403012.9062958
